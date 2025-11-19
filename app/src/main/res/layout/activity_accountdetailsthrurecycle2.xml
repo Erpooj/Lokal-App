@@ -1,0 +1,238 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@color/transprent"
+    android:backgroundTint="@color/transprent"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginHorizontal="3dp"
+    android:layout_marginVertical="2dp"
+    tools:context=".activity.accountdetailsthrurecycle2">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/topbar3"
+        android:layout_width="match_parent"
+        android:layout_height="270dp"
+        android:fitsSystemWindows="true"
+        android:theme="@style/ThemeOverlay.Material3.Light">
+        <com.google.android.material.appbar.CollapsingToolbarLayout
+            android:id="@+id/appcalender3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fitsSystemWindows="true"
+            app:contentScrim="?attr/colorOnPrimary"
+            app:expandedTitleMarginEnd="20dp"
+            app:expandedTitleMarginStart="15dp"
+            app:layout_scrollFlags = "scroll|exitUntilCollapsed|snap">
+
+
+            <androidx.cardview.widget.CardView
+                android:id="@+id/notesrecycle"
+                android:layout_width="match_parent"
+                android:layout_height="270dp"
+                android:layout_marginHorizontal="3dp"
+                android:layout_marginVertical="2dp"
+                android:paddingTop="15dp"
+                android:paddingBottom="15dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="100dp"
+                    android:background="@drawable/images">
+
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="105dp">
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="@color/grey"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                    </View>
+
+                    <ImageView
+                        android:id="@+id/userprofileaccountpage2"
+                        android:layout_width="45dp"
+                        android:layout_height="50dp"
+                        android:layout_margin="15dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
+                        android:clickable="true"
+                        android:focusable="true"
+                        android:src="@drawable/baseline_account_circle_24"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent"
+                        app:tint="?attr/colorOnPrimary">
+
+                    </ImageView>
+
+                    <LinearLayout
+                        android:id="@+id/notetitlelay"
+                        android:layout_width="match_parent"
+                        android:layout_height="170dp"
+                        android:layout_margin="10dp"
+                        android:orientation="vertical"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+
+                        <TextView
+                            android:id="@+id/acccompanyname2"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:padding="3dp"
+                            android:text="Company name"
+                            android:textColor="?attr/colorOnPrimary"
+                            android:textSize="25dp">
+
+                        </TextView>
+
+                        <TextView
+                            android:id="@+id/accaddress2"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:padding="3dp"
+                            android:text="Address"
+                            android:textColor="?attr/colorOnPrimary"
+                            android:textSize="15dp">
+
+                        </TextView>
+
+                        <TextView
+                            android:id="@+id/accfield2"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:padding="3dp"
+                            android:text="Field"
+                            android:textColor="?attr/colorOnPrimary"
+                            android:textSize="15dp">
+
+                        </TextView>
+
+
+                        <!--                <TextView-->
+                        <!--                    android:id="@+id/notedatedis"-->
+                        <!--                    android:layout_gravity="bottom"-->
+                        <!--                    android:gravity="bottom|left"-->
+                        <!--                    android:layout_width="match_parent"-->
+                        <!--                    android:layout_height="wrap_content"-->
+                        <!--                    android:text="date"-->
+                        <!--                    android:textColor="?attr/colorOnPrimary"-->
+                        <!--                    android:textSize="10dp"-->
+                        <!--                    android:padding="2dp"/>-->
+
+                    </LinearLayout>
+
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+
+
+
+            </androidx.cardview.widget.CardView>
+
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="?attr/actionBarSize"
+                app:contentInsetStart="10dp"
+                app:contentInsetStartWithNavigation="10dp"
+                app:layout_collapseMode="pin"
+                app:layout_scrollFlags = "scroll|enterAlwaysCollapsed"
+                app:popupTheme="@style/ThemeOverlay.Material3.Light">
+
+
+                <!--                <ImageView-->
+                <!--                    android:id="@+id/account1"-->
+                <!--                    android:layout_width="45dp"-->
+                <!--                    android:layout_height="35dp"-->
+                <!--                    android:layout_marginStart="300dp"-->
+                <!--                    android:background="?attr/selectableItemBackgroundBorderless"-->
+                <!--                    android:backgroundTint="?attr/colorOnPrimary"-->
+                <!--                    android:clickable="true"-->
+                <!--                    android:src="@drawable/admin_settings"-->
+                <!--                    app:layout_constraintBottom_toBottomOf="parent"-->
+                <!--                    app:layout_constraintEnd_toEndOf="parent"-->
+                <!--                    app:layout_constraintTop_toTopOf="parent"-->
+                <!--                    android:focusable="true" />-->
+
+            </androidx.appcompat.widget.Toolbar>
+
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="8dp"
+        style="@style/ThemeOverlay.Material3.Light"
+        android:orientation="vertical"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/grey">
+
+            </View>
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/accrecomdation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                android:transitionGroup="true"
+                android:clipToPadding="false"
+                app:layout_constraintTop_toBottomOf="@+id/home"/>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+
+
+    <Button
+        android:id="@+id/btn_call"
+        android:layout_width="300dp"
+        android:textColor="@color/card_green"
+        android:layout_height="wrap_content"
+        android:background="@drawable/btnbg"
+        android:text="Call"
+        android:layout_gravity="bottom"
+        android:layout_marginLeft="45dp"/>
+
+
+
+
+
+
+
+
+
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>
+

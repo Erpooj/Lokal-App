@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activity.accountdetailsofuser">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/topbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fitsSystemWindows="true"
+        android:theme="@style/ThemeOverlay.Material3.Light">
+    <com.google.android.material.appbar.CollapsingToolbarLayout
+        android:id="@+id/appcalender"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:fitsSystemWindows="true"
+        app:contentScrim="?attr/colorPrimary"
+        app:expandedTitleMarginEnd="20dp"
+        app:expandedTitleMarginStart="15dp"
+        app:layout_scrollFlags = "scroll|exitUntilCollapsed|snap">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="600dp"
+        tools:context=".activity.Registerpage"
+        android:background="?attr/colorPrimary">
+
+
+        <ImageView
+            android:id="@+id/userprofileaccountpage2"
+            android:layout_width="100dp"
+            android:layout_margin="10dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.01"
+            app:layout_constraintHorizontal_bias="0.01"
+            android:layout_height="100dp"
+            android:src="@drawable/baseline_account_circle_24"
+            app:tint="?attr/colorOnPrimary"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless">
+
+        </ImageView>
+
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/textly9"
+                    android:layout_width="370dp"
+                    android:layout_height="75dp"
+                    android:layout_margin="15dp"
+                    android:hint="Name"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    app:boxStrokeColor="#03A9F4"
+                    app:endIconMode="clear_text"
+                    app:layout_constraintVertical_bias="0.25"
+                    app:layout_constraintHorizontal_bias="0.1"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/accountname"
+                        android:inputType="text"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="?attr/colorOnPrimary"/>
+                </com.google.android.material.textfield.TextInputLayout>
+                <TextView
+                    android:id="@+id/accountemailid"
+                    android:text="Email Id"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:layout_constraintHorizontal_bias="0.45"
+                    app:layout_constraintVertical_bias="0.14"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    >
+
+                </TextView>
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/textly11"
+                    android:layout_width="370dp"
+                    android:layout_height="75dp"
+                    android:layout_margin="15dp"
+                    app:endIconMode="clear_text"
+                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                    android:hint="Phone Number"
+                    app:boxStrokeColor="#03A9F4"
+                    app:counterMaxLength="10"
+                    app:helperTextTextColor="@color/black"
+                    app:layout_constraintHorizontal_bias="0.01"
+                    app:layout_constraintVertical_bias="0.40"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/accountphone"
+                        android:inputType="phone"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:backgroundTint="?attr/colorOnPrimary"/>
+                </com.google.android.material.textfield.TextInputLayout>
+
+
+            <!--                    <ImageView-->
+            <!--                        android:id="@+id/userprofilehomepage"-->
+            <!--                        android:layout_width="50dp"-->
+            <!--                        android:layout_height="50dp"-->
+            <!--                        android:src="@drawable/baseline_account_circle_24"-->
+            <!--                        app:tint="?attr/colorOnPrimary"-->
+            <!--                        android:clickable="true"-->
+            <!--                        android:focusable="true"-->
+            <!--                        android:background="?attr/selectableItemBackgroundBorderless">-->
+
+            <!--                    </ImageView>-->
+            <!--                    <TextView-->
+            <!--                        android:layout_width="wrap_content"-->
+            <!--                        android:layout_height="wrap_content"-->
+            <!--                        android:id="@+id/greeting"-->
+            <!--                        android:text="Hello! Welcome back"-->
+            <!--                        android:textSize="15sp"-->
+            <!--                        android:textStyle="bold|italic"-->
+            <!--                        >-->
+            <!--                    </TextView>-->
+
+
+
+
+
+
+
+<!--                <com.google.android.material.textfield.TextInputLayout-->
+<!--                    android:id="@+id/textly12"-->
+<!--                    android:layout_width="275dp"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"-->
+<!--                    android:hint="Address"-->
+<!--                    app:boxStrokeColor="#03A9F4"-->
+<!--                    app:endIconMode="clear_text"-->
+<!--                    app:layout_constraintVertical_bias="0.63"-->
+<!--                    app:layout_constraintBottom_toBottomOf="parent"-->
+<!--                    app:layout_constraintEnd_toEndOf="parent"-->
+<!--                    app:layout_constraintStart_toStartOf="parent"-->
+<!--                    app:layout_constraintTop_toTopOf="parent">-->
+
+<!--                    <com.google.android.material.textfield.TextInputEditText-->
+<!--                        android:id="@+id/accountaddress"-->
+<!--                        android:inputType="textLongMessage"-->
+<!--                        android:layout_width="match_parent"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:maxLength="15"-->
+<!--                        android:backgroundTint="?attr/colorOnPrimary"/>-->
+<!--                </com.google.android.material.textfield.TextInputLayout>-->
+
+
+                <TextView
+                    android:id="@+id/usertypedisplay"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:contextClickable="true"
+                    android:text="UserType"
+                    android:textSize="20dp"
+                    android:textColor="?attr/colorOnPrimary"
+                    android:layout_marginBottom="5dp"
+                    app:layout_constraintBottom_toBottomOf="parent"
+                    app:layout_constraintLeft_toLeftOf="parent"
+                    app:layout_constraintRight_toRightOf="parent"
+                    app:layout_constraintTop_toTopOf="parent"
+                    app:layout_constraintVertical_bias="0.09"
+                    app:layout_constraintHorizontal_bias="0.45"/>
+
+
+        <Button
+            android:id="@+id/btn_save"
+            android:layout_width="175dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/btnbg"
+            android:text="Save"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.01"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.55"
+            android:textColor="?attr/colorOnPrimary"
+            />
+        <Button
+            android:id="@+id/btn_logout"
+            android:layout_width="175dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/btnbg"
+            android:text="Log Out"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.85"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintVertical_bias="0.55"
+            android:textColor="@color/Red"
+            />
+
+
+
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:contentInsetStart="10dp"
+            app:contentInsetStartWithNavigation="10dp"
+            app:layout_collapseMode="pin"
+            app:layout_scrollFlags = "scroll|enterAlwaysCollapsed"
+            app:popupTheme="@style/ThemeOverlay.Material3.Light">
+
+        </androidx.appcompat.widget.Toolbar>
+
+    </com.google.android.material.appbar.CollapsingToolbarLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+        <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="8dp"
+        style="@style/ThemeOverlay.Material3.Light"
+        android:orientation="vertical"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <TextView
+                android:id="@+id/ownpost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Post Record"
+                android:textColor="?attr/colorOnPrimary"
+                android:textSize="15dp"
+                android:layout_marginTop="10dp"
+                android:padding="3dp">
+
+            </TextView>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/home3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                android:transitionGroup="true"
+                android:clipToPadding="false"
+                app:layout_constraintTop_toBottomOf="@+id/home"/>
+
+        </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+
+    <com.google.android.material.bottomappbar.BottomAppBar
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:id="@+id/bottombar"
+        app:fabCradleMargin="10dp"
+        app:fabCradleRoundedCornerRadius="10dp"
+        android:background="@color/card_blue"
+        android:backgroundTint="@color/card_blue"
+        app:fabCradleVerticalOffset="10dp">
+        <com.google.android.material.bottomnavigation.BottomNavigationView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/bottombarnav"
+            android:layout_marginRight="16dp"
+            app:menu="@menu/bottombar"
+            android:background="@color/card_blue">
+
+        </com.google.android.material.bottomnavigation.BottomNavigationView>
+    </com.google.android.material.bottomappbar.BottomAppBar>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

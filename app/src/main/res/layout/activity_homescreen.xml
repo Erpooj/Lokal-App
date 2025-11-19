@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activity.Homescreen"
+    tools:ignore="ExtraText"
+    android:background="?attr/colorPrimary">
+
+
+
+
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/topbar"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:fitsSystemWindows="true"
+        android:theme="@style/ThemeOverlay.Material3.Light">
+        <com.google.android.material.appbar.CollapsingToolbarLayout
+            android:id="@+id/appcalender"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fitsSystemWindows="true"
+            app:contentScrim="?attr/colorPrimary"
+            app:expandedTitleMarginEnd="20dp"
+            app:expandedTitleMarginStart="15dp"
+            app:layout_scrollFlags = "scroll|exitUntilCollapsed|snap">
+            <androidx.cardview.widget.CardView
+                android:id="@+id/cardviewstartapp"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:elevation="30dp"
+                app:cardBackgroundColor="?attr/colorPrimary"
+                app:cardElevation="30dp"
+                app:cardMaxElevation="30dp">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <androidx.viewpager.widget.ViewPager
+                        android:id="@+id/viewPagarer"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent" />
+                </RelativeLayout>
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginTop="50dp"
+                    android:layout_marginStart="10dp">
+
+
+
+                </LinearLayout>
+
+
+            </androidx.cardview.widget.CardView>
+            <androidx.appcompat.widget.Toolbar
+                android:id="@+id/toolbar"
+                android:layout_width="match_parent"
+                android:layout_height="?attr/actionBarSize"
+                app:contentInsetStart="10dp"
+                app:contentInsetStartWithNavigation="10dp"
+                app:layout_collapseMode="pin"
+                app:layout_scrollFlags = "scroll|enterAlwaysCollapsed"
+                app:popupTheme="@style/ThemeOverlay.Material3.Light">
+
+
+
+
+
+
+
+
+
+            </androidx.appcompat.widget.Toolbar>
+
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="8dp"
+        style="@style/ThemeOverlay.Material3.Light"
+        android:orientation="vertical"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+
+
+
+            <TextView
+                android:id="@+id/Reviewwriten"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Recommadation"
+                android:textColor="?attr/colorOnPrimary"
+                android:textSize="15dp"
+                android:layout_marginTop="10dp"
+                android:padding="3dp">
+
+            </TextView>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/home2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+                android:transitionGroup="true"
+                android:clipToPadding="false"
+                app:layout_constraintTop_toBottomOf="@+id/home"/>
+
+        </LinearLayout>
+
+    </androidx.core.widget.NestedScrollView>
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_margin="15dp"
+        android:layout_gravity="top"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="@drawable/btnbg2">
+        <EditText
+            android:id="@+id/searchbaredit"
+            android:layout_width="match_parent"
+            android:layout_marginRight="50dp"
+            android:layout_height="40dp"
+            android:background="@color/transprent"
+            android:padding="10dp"
+            android:hint="Search Here..."
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+        </EditText>
+        <ImageView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/searchbtn"
+            android:clickable="true"
+            android:focusable="true"
+            android:src="@drawable/baseline_search_24"
+            app:layout_constraintLeft_toRightOf="@+id/searchbaredit"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+        </ImageView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.google.android.material.bottomappbar.BottomAppBar
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        android:id="@+id/bottombar"
+        app:fabCradleMargin="10dp"
+        android:background="@color/card_blue"
+        android:backgroundTint="@color/card_blue"
+        app:fabCradleRoundedCornerRadius="10dp"
+        app:fabCradleVerticalOffset="10dp">
+        <com.google.android.material.bottomnavigation.BottomNavigationView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:id="@+id/bottombarnav"
+            android:layout_marginRight="16dp"
+            app:menu="@menu/bottombar"
+            android:background="@color/card_blue">
+
+        </com.google.android.material.bottomnavigation.BottomNavigationView>
+    </com.google.android.material.bottomappbar.BottomAppBar>
+
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/add_btn"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:src="@drawable/baseline_add"
+        app:layout_anchor="@id/bottombar"
+        app:tint="@color/blue" />
+
+
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

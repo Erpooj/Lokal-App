@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/transprent"
+    android:backgroundTint="@color/transprent"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:layout_goneMarginTop="10dp"
+    android:layout_marginTop="15dp"
+    >
+
+
+            <LinearLayout
+                android:id="@+id/notetitlelay"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                >
+
+                <TextView
+                    android:id="@+id/reviewgivenname"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Name"
+                    android:textColor="?attr/colorOnPrimary"
+                    android:layout_marginTop="10dp"
+                    android:textSize="17dp"
+                    android:padding="3dp">
+
+                </TextView>
+                <TextView
+                    android:id="@+id/reviewgive"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Review"
+                    android:textColor="?attr/colorOnPrimary"
+                    android:layout_marginTop="10dp"
+                    android:textSize="10dp"
+                    android:padding="3dp">
+
+                </TextView>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/grey">
+
+                </View>
+
+            </LinearLayout>
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+

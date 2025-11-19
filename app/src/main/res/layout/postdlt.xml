@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:background="@color/transprent"
+android:backgroundTint="@color/transprent"
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:layout_marginHorizontal="3dp"
+android:layout_marginVertical="2dp"
+app:cardCornerRadius="15dp"
+app:cardElevation="15dp">
+
+
+<androidx.cardview.widget.CardView
+    android:id="@+id/notesrecycle"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginHorizontal="3dp"
+    android:layout_marginVertical="2dp"
+    android:paddingTop="15dp"
+    android:paddingBottom="15dp"
+    app:layout_constraintBottom_toBottomOf="parent"
+    app:layout_constraintStart_toStartOf="parent"
+    app:layout_constraintTop_toTopOf="parent"
+    android:elevation="60dp"
+    app:cardMaxElevation="60dp"
+    app:cardCornerRadius="30dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:id="@+id/userprofilerequirment"
+            android:layout_width="45dp"
+            android:layout_margin="15dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            android:layout_height="50dp"
+            android:src="@drawable/baseline_account_circle_24"
+            app:tint="?attr/colorOnPrimary"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless">
+
+        </ImageView>
+
+        <LinearLayout
+            android:id="@+id/notetitlelay"
+            android:layout_width="match_parent"
+            android:layout_height="230dp"
+            android:layout_margin="10dp"
+            android:orientation="vertical"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            >
+
+
+
+
+
+            <TextView
+                android:id="@+id/companyname"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Company name"
+                android:textColor="?attr/colorOnPrimary"
+                android:layout_marginTop="10dp"
+                android:textSize="20dp"
+                android:padding="3dp">
+
+            </TextView>
+            <TextView
+                android:id="@+id/field"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Field"
+                android:textColor="?attr/colorOnPrimary"
+                android:textSize="15dp"
+                android:layout_marginTop="10dp"
+                android:padding="3dp">
+
+            </TextView>
+            <TextView
+                android:id="@+id/address"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Address"
+                android:textColor="?attr/colorOnPrimary"
+                android:layout_marginTop="10dp"
+                android:textSize="15dp"
+                android:padding="3dp">
+
+            </TextView>
+            <TextView
+                android:id="@+id/price"
+                android:inputType="number"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="180000/-"
+                android:textColor="?attr/colorOnPrimary"
+                android:textSize="15dp"
+                android:layout_marginTop="10dp"
+                android:padding="3dp">
+
+            </TextView>
+            <TextView
+                android:id="@+id/phone"
+                android:inputType="phone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Phone Number"
+                android:textColor="?attr/colorOnPrimary"
+                android:textSize="15dp"
+                android:layout_marginTop="10dp"
+                android:padding="3dp">
+
+            </TextView>
+
+
+
+            <!--                <TextView-->
+            <!--                    android:id="@+id/notedatedis"-->
+            <!--                    android:layout_gravity="bottom"-->
+            <!--                    android:gravity="bottom|left"-->
+            <!--                    android:layout_width="match_parent"-->
+            <!--                    android:layout_height="wrap_content"-->
+            <!--                    android:text="date"-->
+            <!--                    android:textColor="?attr/colorOnPrimary"-->
+            <!--                    android:textSize="10dp"-->
+            <!--                    android:padding="2dp"/>-->
+
+        </LinearLayout>
+        <ImageView
+            android:id="@+id/delete2"
+            android:layout_width="25dp"
+            android:layout_margin="15dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            android:layout_height="50dp"
+            android:src="@drawable/baseline_delete_24"
+            app:tint="?attr/colorOnPrimary"
+            android:clickable="true"
+            android:focusable="true"
+            android:background="?attr/selectableItemBackgroundBorderless">
+
+        </ImageView>
+
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+</androidx.cardview.widget.CardView>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+
+    <!--    <?xml version="1.0" encoding="utf-8"?>-->
+    <!--<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"-->
+    <!--xmlns:app="http://schemas.android.com/apk/res-auto"-->
+    <!--android:layout_width="match_parent"-->
+    <!--android:layout_height="wrap_content"-->
+    <!--android:layout_marginTop="10dp"-->
+    <!--android:layout_marginBottom="10dp"-->
+    <!--android:background="@color/transprent"-->
+    <!--android:backgroundTint="@color/transprent"-->
+    <!--android:clickable="true"-->
+    <!--android:focusable="true">-->
+
+    <!--<androidx.cardview.widget.CardView-->
+    <!--    android:id="@+id/contentcard"-->
+    <!--    android:layout_width="match_parent"-->
+    <!--    android:layout_height="wrap_content"-->
+    <!--    app:layout_constraintBottom_toBottomOf="parent"-->
+    <!--    app:layout_constraintEnd_toEndOf="parent"-->
+    <!--    app:layout_constraintStart_toStartOf="parent"-->
+    <!--    app:layout_constraintTop_toBottomOf="@+id/centerline2"-->
+    <!--    android:layout_marginStart="25dp"-->
+    <!--    android:layout_marginEnd="25dp"-->
+    <!--    app:cardCornerRadius="25dp"-->
+    <!--    android:background="?attr/selectableItemBackground"-->
+    <!--    android:clickable="true"-->
+    <!--    android:focusable="true">-->
+
+    <!--    <androidx.constraintlayout.widget.ConstraintLayout-->
+    <!--        android:layout_width="match_parent"-->
+    <!--        android:layout_height="wrap_content">-->
+
+    <!--        <TextView-->
+    <!--            android:id="@+id/enternote"-->
+    <!--            android:layout_width="match_parent"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:gravity="center"-->
+    <!--            android:maxHeight="125dp"-->
+    <!--            android:minWidth="125dp"-->
+    <!--            android:padding="5dp"-->
+    <!--            android:text="@string/sample_note"-->
+    <!--            android:textSize="15sp"-->
+    <!--            app:layout_constraintBottom_toBottomOf="parent"-->
+    <!--            app:layout_constraintEnd_toEndOf="parent"-->
+    <!--            app:layout_constraintStart_toStartOf="parent"-->
+    <!--            app:layout_constraintTop_toTopOf="parent" />-->
+
+    <!--        <View-->
+    <!--            android:layout_width="0dp"-->
+    <!--            android:layout_height="0dp"-->
+    <!--            app:layout_constraintBottom_toBottomOf="@+id/enternote"-->
+    <!--            app:layout_constraintStart_toStartOf="@+id/enternote"-->
+    <!--            app:layout_constraintTop_toTopOf="@+id/enternote"-->
+    <!--            app:layout_constraintEnd_toEndOf="@+id/enternote"-->
+    <!--            android:background="@drawable/black_shade"/>-->
+
+    <!--    </androidx.constraintlayout.widget.ConstraintLayout>-->
+
+    <!--</androidx.cardview.widget.CardView>-->
+
+    <!--<RelativeLayout-->
+    <!--    android:id="@+id/centerline"-->
+    <!--    android:layout_width="match_parent"-->
+    <!--    android:layout_height="wrap_content"-->
+    <!--    app:layout_constraintTop_toTopOf="@+id/contentcard"-->
+    <!--    app:layout_constraintBottom_toBottomOf="@+id/contentcard"-->
+    <!--    app:layout_constraintStart_toStartOf="@+id/contentcard"-->
+    <!--    app:layout_constraintEnd_toEndOf="@+id/contentcard">-->
+
+    <!--</RelativeLayout>-->
+
+    <!--<RelativeLayout-->
+    <!--    android:id="@+id/centerline2"-->
+    <!--    android:layout_width="match_parent"-->
+    <!--    android:layout_height="wrap_content"-->
+    <!--    app:layout_constraintTop_toTopOf="@+id/titlecard"-->
+    <!--    app:layout_constraintBottom_toBottomOf="@+id/titlecard"-->
+    <!--    app:layout_constraintStart_toStartOf="@+id/titlecard"-->
+    <!--    app:layout_constraintEnd_toEndOf="@+id/titlecard">-->
+
+    <!--</RelativeLayout>-->
+
+    <!--<androidx.cardview.widget.CardView-->
+    <!--    android:id="@+id/titlecard"-->
+    <!--    android:layout_width="match_parent"-->
+    <!--    android:layout_height="wrap_content"-->
+    <!--    app:layout_constraintEnd_toEndOf="@+id/contentcard"-->
+    <!--    app:layout_constraintStart_toStartOf="@+id/contentcard"-->
+    <!--    app:layout_constraintTop_toTopOf="parent"-->
+    <!--    android:layout_marginStart="10dp"-->
+    <!--    android:layout_marginEnd="10dp"-->
+    <!--    app:cardCornerRadius="25dp"-->
+    <!--    android:background="?attr/selectableItemBackground"-->
+    <!--    android:clickable="true"-->
+    <!--    android:focusable="true">-->
+
+    <!--    <LinearLayout-->
+    <!--        android:layout_width="match_parent"-->
+    <!--        android:layout_height="wrap_content"-->
+    <!--        android:layout_gravity="center"-->
+    <!--        android:gravity="center"-->
+    <!--        android:orientation="vertical">-->
+
+    <!--        <TextView-->
+    <!--            android:layout_width="match_parent"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:maxLines="1"-->
+    <!--            android:minLines="1"-->
+    <!--            android:text="TITLE OF YOUR NOTES"-->
+    <!--            android:textSize="20dp"-->
+    <!--            android:gravity="center"-->
+    <!--            android:layout_margin="10dp">-->
+
+    <!--        </TextView>-->
+
+    <!--        <androidx.constraintlayout.widget.ConstraintLayout-->
+    <!--            android:layout_width="wrap_content"-->
+    <!--            android:layout_height="wrap_content"-->
+    <!--            android:layout_gravity="bottom|center">-->
+
+    <!--            <ImageView-->
+    <!--                android:id="@+id/date_img"-->
+    <!--                android:layout_width="12dp"-->
+    <!--                android:layout_height="12dp"-->
+    <!--                android:src="@drawable/baseline_calendar_today_24"-->
+    <!--                app:layout_constraintBottom_toBottomOf="@id/note_date"-->
+    <!--                app:layout_constraintEnd_toStartOf="@id/note_date"-->
+    <!--                app:layout_constraintTop_toTopOf="@id/note_date">-->
+
+    <!--            </ImageView>-->
+
+    <!--            <com.google.android.material.textview.MaterialTextView-->
+    <!--                android:id="@+id/note_date"-->
+    <!--                android:layout_width="wrap_content"-->
+    <!--                android:layout_height="wrap_content"-->
+    <!--                android:gravity="center"-->
+    <!--                android:padding="5dp"-->
+    <!--                android:text="dd-mm-yy"-->
+    <!--                app:layout_constraintTop_toTopOf="parent"-->
+    <!--                app:layout_constraintBottom_toBottomOf="parent"-->
+    <!--                app:layout_constraintStart_toEndOf="@id/date_img">-->
+
+    <!--            </com.google.android.material.textview.MaterialTextView>-->
+
+    <!--        </androidx.constraintlayout.widget.ConstraintLayout>-->
+    <!--    </LinearLayout>-->
+
+
+
+    <!--</androidx.cardview.widget.CardView>-->
+
+
+
+
+    <!--</androidx.constraintlayout.widget.ConstraintLayout>-->
+
+
+
+
+
+

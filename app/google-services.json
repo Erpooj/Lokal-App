@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "707982194678",
+    "firebase_url": "https://project-6-b5f84-default-rtdb.firebaseio.com",
+    "project_id": "project-6-b5f84",
+    "storage_bucket": "project-6-b5f84.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:707982194678:android:4e6e7a8fea08b5e088f9d7",
+        "android_client_info": {
+          "package_name": "com.example.sem6"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "707982194678-hkj54p9vp51mmv2ri2e82rjcrtrio9ut.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsWNyYSZ_6ZS7vORlpuadpDsHy1occ0zE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "707982194678-hkj54p9vp51mmv2ri2e82rjcrtrio9ut.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
